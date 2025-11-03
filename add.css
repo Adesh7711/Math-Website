@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #00cc99, #0072ff);
+  color: white;
+  min-height: 100vh;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 20px 70px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  font-size: 1.8em;
+  font-weight: 700;
+  color: #0072ff;
+}
+
+.logo span {
+  color: #00cc99;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  background: #00cc99;
+  color: white;
+}
+
+/* Calculator box */
+.calculator {
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.calc-box {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.calc-box h2 {
+  margin-bottom: 20px;
+  font-size: 1.8em;
+}
+
+.calc-box input {
+  width: 220px;
+  padding: 10px;
+  margin: 10px;
+  border: none;
+  border-radius: 8px;
+}
+
+.calc-box button {
+  background: #00cc99;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.calc-box button:hover {
+  background: #009977;
+}
+
+#result {
+  margin-top: 15px;
+  font-size: 1.3em;
+  font-weight: 600;
+}
+
+/* Footer */
+footer {
+  background: white;
+  color: #333;
+  text-align: center;
+  padding: 15px;
+  font-weight: 600;
+}

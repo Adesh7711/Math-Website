@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Volume of Sphere</title>
+  <link rel="stylesheet" href="sphere.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">Umma University</div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="add.html">Add Numbers</a></li>
+        <li><a href="circle.html">Area of Circle</a></li>
+        <li><a href="sphere.html" class="active">Volume of Sphere</a></li>
+        <li><a href="triangle.html">Area of Triangle</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <h1>Find the Volume of a Sphere</h1>
+      <p>Enter the radius to calculate the volume of the sphere.</p>
+
+      <div class="calc-box">
+        <input type="number" id="radiusSphere" placeholder="Enter radius (r)">
+        <button onclick="findSphereVolume()">Calculate</button>
+        <p id="result">Volume: </p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Umma University. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

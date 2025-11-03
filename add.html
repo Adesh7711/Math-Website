@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Numbers</title>
+  <link rel="stylesheet" href="add.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">Umma<span>University</span></div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="add.html" class="active">Add Numbers</a></li>
+        <li><a href="circle.html">Area of Circle</a></li>
+        <li><a href="sphere.html">Volume of Sphere</a></li>
+        <li><a href="triangle.html">Area of Triangle</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="calculator">
+    <div class="calc-box">
+      <h2>Add Two Numbers</h2>
+      <input type="number" id="num1" placeholder="First number">
+      <input type="number" id="num2" placeholder="Second number">
+      <button onclick="addNumbers()">Calculate</button>
+      <p id="result"></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Umma University</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
